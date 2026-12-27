@@ -9,7 +9,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty false",
-    "deploy": "npm run build && npx wrangler pages deploy dist --project-name pune-city-underworld"
+    "deploy": "npm run build && npx wrangler deploy"
   },
   "dependencies": {
     "@fontsource/bebas-neue": "^5.2.7",
